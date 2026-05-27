@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="search-panel">
+      <h1>Weather Dashboard</h1>
+      <p>Search a city to get live weather details.</p>
+      <form id="search-form">
+        <label for="city-input">City name</label>
+        <div class="input-group">
+          <input id="city-input" type="text" placeholder="e.g. London" required />
+          <button type="submit">Search</button>
+        </div>
+      </form>
+      <div id="message" class="message"></div>
+    </section>
+
+    <section id="weather-card" class="weather-card hidden">
+      <div class="weather-header">
+        <h2 id="city-name"></h2>
+        <p id="weather-description"></p>
+      </div>
+      <div class="weather-grid">
+        <div class="weather-tile">
+          <span>Temperature</span>
+          <strong id="temperature"></strong>
+        </div>
+        <div class="weather-tile">
+          <span>Feels like</span>
+          <strong id="feels-like"></strong>
+        </div>
+        <div class="weather-tile">
+          <span>Humidity</span>
+          <strong id="humidity"></strong>
+        </div>
+        <div class="weather-tile">
+          <span>Wind speed</span>
+          <strong id="wind-speed"></strong>
+        </div>
+      </div>
+      <div class="weather-extra">
+        <p><strong>Observation:</strong> <span id="coordinates"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
